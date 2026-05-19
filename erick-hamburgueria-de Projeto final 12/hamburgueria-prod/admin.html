@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/estilo.css" />
+  <title>Admin - Hamburgueria D.E</title>
+</head>
+
+<body class="without-cart">
+
+  <div class="cabecalho" id="cabecalho">
+    <h1>Área do Admin</h1>
+    <p>Login seguro para visualizar a planilha de vendas</p>
+
+    <nav class="navegacao">
+      <a href="index.html">Início</a>
+      <a href="admin.html" class="active">Admin</a>
+    </nav>
+  </div>
+
+  <div class="sales-page">
+    <div class="sales-intro">
+      <p>Use seu usuário e senha para acessar o relatório de vendas. Apenas o proprietário deve acessar esta área.</p>
+    </div>
+
+    <form id="admin-login-form" class="admin-login-form">
+      <label for="admin-user">Usuário</label>
+      <input type="text" id="admin-user" required placeholder="admin" />
+
+      <label for="admin-password">Senha</label>
+      <input type="password" id="admin-password" required placeholder="********" />
+
+      <button type="submit">Entrar</button>
+    </form>
+
+    <p class="sales-note">Usuário padrão: <strong>admin</strong>. Senha padrão: <strong>hamburgueria123</strong>.</p>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 - Hamburgueria D.E</p>
+    <p>Desenvolvido por Erick Juan</p>
+  </footer>
+
+  <script src="js/admin.js"></script>
+</body>
+
+</html>

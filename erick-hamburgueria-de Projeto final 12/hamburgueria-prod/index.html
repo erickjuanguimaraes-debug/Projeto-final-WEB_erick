@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/estilo.css" />
+  <script src="js/dados.js"></script>
+  <title>Hamburgueria D.E</title>
+</head>
+
+<body>
+
+  <div class="cabecalho" id="cabecalho">
+    <h1>Bem vindo a Hamburgueria D.E 🍔</h1>
+    <p>Melhor hamburgueria da região</p>
+
+    <nav class="navegacao">
+
+      <a href="#bio-hamburgueria">Sobre nós</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#horario-atendimento">Horário</a>
+      <a href="#final">Contato</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </div>
+
+  <div class="carousel-container">
+
+    <!-- Slide 1 -->
+    <div class="slide fade">
+      <img src="img/banner1.png" alt="Promoção 1">
+      <div class="caption">🍔 Hambúrgueres artesanais com ingredientes selecionados!</div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide fade">
+      <img src="img/banner2.jpeg" alt="Promoção 2">
+      <div class="caption">Aproveite nossos Incriveis Combos!</div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide fade">
+      <img src="img/batata frita 12.png" alt="Promoção 3">
+      <div class="caption">🍟Batata Especial que voce nunca vai esquecer!</div>
+    </div>
+
+
+    <!-- Botões de navegação -->
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+  </div>
+
+  <!-- Pontos indicativos -->
+  <div class="dots-container">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+  </div>
+
+  <div class="bio-hamburgueria" id="bio-hamburgueria">
+    <h2>Sobre nós</h2>
+    <p>Somos uma hamburgueria especializada em lanches artesanais, preparados com ingredientes de qualidade e muito
+      cuidado. Nosso cardápio vai desde os clássicos até hambúrgueres especiais, atendendo todos os gostos.</p>
+  </div>
+
+<div class="menu" id="cardapio">
+
+  <h2>🍔 Cardápio</h2>
+
+  <h3>🍔 Burgers Clássicos</h3>
+
+  <div class="item">
+    <span>Classic Burger – R$ 18,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Cheeseburger Duplo – R$ 22,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>X-Bacon – R$ 24,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>X-Salada – R$ 21,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <h3>💥 Burgers Especiais</h3>
+
+  <div class="item">
+    <span>Smash Duplo – R$ 26,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Barbecue Bacon – R$ 29,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Chicken Crispy – R$ 25,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Veggie Burger – R$ 27,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <h3>🌶️ Burgers Premium</h3>
+
+  <div class="item">
+    <span>Monster Burger – R$ 39,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Blue Cheese Burger – R$ 34,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Truffle Burger – R$ 36,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <h3>🍟 Acompanhamentos</h3>
+
+  <div class="item">
+    <span>Batata frita – R$ 10,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Batata com cheddar e bacon – R$ 22,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Onion rings – R$ 19,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Nuggets de frango – R$ 16,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Batata rústica – R$ 17,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <h3>🥤 Bebidas</h3>
+
+  <div class="item">
+    <span>Refrigerante lata – R$ 6,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Refrigerante 600ml – R$ 9,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Suco natural – R$ 8,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Água sem gás – R$ 4,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Água com gás – R$ 5,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <h3>🍺 Bebidas Alcoólicas</h3>
+
+  <div class="item">
+    <span>Caipirinha – R$ 9,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Cerveja artesanal – R$ 16,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Chopp (400ml) – R$ 12,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <h3>🍨 Sobremesas</h3>
+
+  <div class="item">
+    <span>Milkshake – R$ 16,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Brownie com sorvete – R$ 18,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Sundae – R$ 12,90</span>
+    <button>Adicionar</button>
+  </div>
+
+  <div class="item">
+    <span>Casquinha – R$ 6,90</span>
+    <button>Adicionar</button>
+  </div>
+
+</div>
+
+
+
+  <div class="horario-atendimento" id="horario-atendimento">
+    <h2>Horário de atendimento:</h2>
+    <p>Segunda a Sexta: 14:00 - 23:00</p>
+    <p>Sábado e Domingo: 12:00 - 00:30</p>
+  </div>
+
+  <div class="final" id="final">
+    <h2>Entre em contato</h2>
+    <p class="final-intro">Peça seu pedido, tire dúvidas ou reserve seu combo favorito. Estamos prontos para atender você com rapidez e sabor.</p>
+
+    <div class="final-grid">
+      <div class="final-info">
+        <div class="contact-card">
+          <h3>Fale direto com a hamburgueria</h3>
+          <p>Nosso atendimento é feito pelo WhatsApp, e-mail ou diretamente na loja. Confira as maneiras mais rápidas de falar conosco.</p>
+          <ul class="contact-list">
+            <li><strong>WhatsApp:</strong> <a class="whatsapp-icon-link" href="https://wa.me/5511954989143" target="_blank" rel="noreferrer noopener" aria-label="WhatsApp">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
+                <path d="M380.9 97.1C339 55.1 286.2 32 228.8 32 110.8 32 16 126.8 16 244.8c0 43.4 11.3 85.9 32.8 123L0 480l112.4-28.7c35.5 19.5 75.6 29.7 116 29.7h0c118 0 212.8-94.8 212.8-212.8 0-57.4-23.1-110.2-64.3-152.1zm-152 322.5c-36.5 0-72.2-9.8-103-28.3l-7.4-4.4-66.6 17 17-64.9-4.8-7.5c-20.9-32.5-31.8-69.9-31.8-108.4 0-104.9 85.4-190.3 190.4-190.3 50.8 0 98.5 19.8 134.4 55.8 35.8 36 55.6 83.8 55.6 134.7 0 104.9-85.4 190.3-190.4 190.3zm101-138.8c-5.5-2.8-32.5-16-37.5-17.8-5-1.8-8.6-2.8-12.2 2.8s-14 17.8-17.2 21.5c-3.2 3.7-6.4 4.2-11.9 1.4-32.2-16.1-53.2-28.8-74.6-65.2-5.6-9.7 5.6-9 16.1-29.8 1.8-3.7.9-6.9-.5-9.6-1.4-2.8-12.2-29.4-16.7-40.3-4.4-10.8-8.9-9.4-12.2-9.6-3.2-.2-7-0.2-10.7-.2s-9.6 1.4-14.6 6.9c-5 5.5-19 18.6-19 45.3s19.5 52.6 22.2 56.2c2.8 3.7 38.4 58.6 93 82.2 13 5.6 23.1 9 31 11.5 13 3.7 24.8 3.2 34.1 1.9 10.4-1.3 32.5-13.3 37.1-26.2 4.6-12.8 4.6-23.7 3.2-26.2-1.4-2.5-5-3.7-10.5-6.5z"/>
+              </svg>
+            </a></li>
+            <li><strong>E-mail:</strong> <a href="mailto:info@hamburgueriade.com.br">info@hamburgueriade.com.br</a></li>
+            <li><strong>Endereço:</strong> Avenida Paulista, 1500 – 12º andar, Bela Vista, São Paulo - SP</li>
+            <li><strong>Atendimento:</strong> Seg-Sex 14h–23h | Sáb-Dom 12h–00h30</li>
+          </ul>
+        </div>
+      </div>
+
+      <form id="contato-form" class="final-form">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua dúvida ou pedido" required></textarea>
+
+        <button type="submit">Enviar mensagem</button>
+      </form>
+    </div>
+  </div>
+
+
+  <div id="cart-modal" class="cart-modal hidden">
+    <div class="cart-modal-content" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <button id="cart-close" class="cart-close" type="button" aria-label="Fechar carrinho">×</button>
+      <h3 id="cart-title">Compras</h3>
+      <div id="cart-list" class="cart-list">
+        <p class="cart-empty">Seu carrinho está vazio.</p>
+      </div>
+      <div class="cart-summary">
+        <span id="cart-total">Total: R$ 0,00</span>
+        <button id="clear-cart" type="button">Limpar carrinho</button>
+      </div>
+      <div class="payment-section">
+        <h4>Forma de pagamento</h4>
+        <div class="payment-options">
+          <label><input type="radio" name="payment-method" value="Pix" checked> Pix</label>
+          <label><input type="radio" name="payment-method" value="Dinheiro"> Dinheiro</label>
+          <label><input type="radio" name="payment-method" value="Cartão de débito/crédito"> Cartão de débito/crédito</label>
+        </div>
+      </div>
+      <div class="cart-actions">
+        <button id="checkout-cart" type="button">Finalizar pedido</button>
+      </div>
+      <p class="cart-note">A planilha de vendas está disponível apenas na área administrativa.</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 - Hamburgueria D.E</p>
+    <p>Desenvolvido por Erick Juan</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/carosel.js"></script>
+
+</body>
+
+</html>

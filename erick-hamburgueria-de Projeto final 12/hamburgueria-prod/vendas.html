@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/estilo.css" />
+  <title>Planilha de Vendas - Hamburgueria D.E</title>
+</head>
+
+<body class="without-cart">
+
+  <div class="cabecalho" id="cabecalho">
+    <h1>Planilha de vendas</h1>
+    <p>Relatório de pedidos finalizados</p>
+
+    <nav class="navegacao">
+      <a href="index.html">Início</a>
+      <a href="vendas.html" class="active">Planilha</a>
+      <a href="#sales-table">Relatório</a>
+    </nav>
+  </div>
+
+  <div class="sales-page">
+    <div class="sales-intro">
+      <p>Este relatório apresenta todas as vendas concluídas, incluindo produtos, quantidades, valores e totais. Ele foi criado para facilitar o acompanhamento diário do desempenho da hamburgueria e permitir decisões mais rápidas sobre estoque e promoções.</p>
+      <p>Os pedidos finalizados são salvos localmente no navegador e podem ser exportados em CSV ou enviados para Google Planilhas.</p>
+    </div>
+
+    <div class="sales-actions">
+      <button id="export-sales-csv" type="button">Exportar CSV</button>
+      <button id="send-google-sheets" type="button">Enviar para Google Planilha</button>
+      <button id="logout-admin" type="button">Sair</button>
+    </div>
+
+    <div id="sales-table" class="sales-table-container"></div>
+
+    <p class="sales-note">Se desejar enviar ao Google Planilhas, configure a URL do Apps Script no arquivo <code>js/sales.js</code>.</p>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 - Hamburgueria D.E</p>
+    <p>Desenvolvido por Erick Juan</p>
+  </footer>
+
+  <script src="js/sales.js"></script>
+</body>
+
+</html>
